@@ -1,0 +1,11 @@
+<!--Graças ao method="POST" eu consigo preencher o formulario e clicar no botao Cadastrar Postagem ele vai me redericionar para rota add-->
+
+<!--Graças ao name="titulo" e name="conteudo" quando eu preencher os campos de formulario ele me redereciona para rota de add com os dados do formulario-->
+<form action="/add" method="POST">
+  <p>Título: </p>
+  <input type="text" name="titulo">
+  <p>Conteúdo: </p>
+  <textarea name="conteudo"></textarea>
+  <br/>
+  <button type="submit">Cadastrar Postagem</button>
+</form>

@@ -1,0 +1,13 @@
+<h1>Lista de posts: </h1>
+
+<!--Exibindo todos os Dados salvo no banco de dados-->
+<!--Listando todos os dados salvo no banco de dados-->
+{{#each posts}}
+  <small>Data: {{createdAt}}</small>
+  <h1>Titulo: {{titulo}}</h1>
+  <p>Conteudo: {{conteudo}}</p>
+  <!--Botão de deletar os posts ou os valores do banco de dados-->
+  <a href="/deletar/{{id}}"><button>Deletar</button></a>
+  <hr>
+
+{{/each}}
